@@ -1,0 +1,3 @@
+volk_32f_x2_add_32f avx avx
+volk_32fc_x2_multiply_32fc sse3 u_avx
+volk_8ic_x2_multiply_conjugate_16ic generic generic

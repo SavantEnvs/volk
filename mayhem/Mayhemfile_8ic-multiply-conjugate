@@ -1,0 +1,8 @@
+project: savantenvs/volk
+target: 8ic-multiply-conjugate
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/8ic-multiply-conjugate/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_8ic_multiply_conjugate
+    libfuzzer: true

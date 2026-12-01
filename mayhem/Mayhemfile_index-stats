@@ -1,0 +1,8 @@
+project: savantenvs/volk
+target: index-stats
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/index-stats/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_index_stats
+    libfuzzer: true

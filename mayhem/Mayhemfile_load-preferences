@@ -1,0 +1,8 @@
+project: savantenvs/volk
+target: load-preferences
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/load-preferences/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_load_preferences
+    libfuzzer: true
